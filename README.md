@@ -88,6 +88,6 @@ Strength: backend (performance, reliability, operations). I’ve also worked wit
 ---
 
 ## Contacto / Contact
-- LinkedIn: https://www.linkedin.com/in/natalia-jaimes-rotta-19a15420/
+- LinkedIn: https://www.linkedin.com/in/nataliajaimesrotta/
 - GitHub: https://github.com/alexandrarotta
 - Email: natalia [dot] jaimes [at] gmail [dot] com
